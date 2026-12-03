@@ -1,0 +1,82 @@
+html{
+	height: 100%;
+	width: 100%;
+	background-image: url(https://www.cuisineetsentiments.com/images/planche-de-bois_2.jpg);
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+#div1{
+	height: 10%;
+}
+
+#titre{
+	text-align: center;
+	font-style: italic;
+	color: antiquewhite;
+}
+
+#div2{
+	width: cover;
+	height: 5%;
+}
+
+#score{
+	color: antiquewhite;
+	font-size: 30px;
+}
+
+#div3{
+	width: cover;
+	height: cover;
+}
+
+.bd{
+	padding: 9% 9%;
+	margin: 1% 1%;
+	margin-right: 20%;
+	border-width: 20px;
+	border-radius: 50px;
+}
+
+.bg{
+	padding: 9% 9%;
+	margin: 1% 1%;
+	margin-left: 28%;
+	border-width: 20px;
+	border-radius: 50px;
+}
+
+#rouge{
+	background-color: #BC4545;
+	border-color: #D45050;
+	
+}
+
+#jaune{
+	background-color: #C5B540;
+	border-color: #DCC94D;
+	float:left;
+
+}
+
+#bleu{
+	background-color: #9062B6;
+	border-color: #B488DE;
+	float:left;
+
+}
+
+#vert{
+	background-color: #75BC45;
+	border-color: #84D051;
+	
+}
+
+#start{
+	background-color: transparent;
+	border-color: transparent;
+	color: antiquewhite;
+	font-weight: bold;
+	font-size: 15px;
+}
